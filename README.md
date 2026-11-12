@@ -42,18 +42,3 @@ pip install torch tiktoken datasets numpy
 ```
 
 ---
-
-## 🚀 Usage / How to Run
-
-### 1️⃣ Data Preparation
-Before starting the training process, you need to prepare and tokenize the FineWeb-Edu dataset. Ensure you are in the project directory and run the data preparation cells in your notebook (or data preparation script) to download, shard, and tokenize the dataset into a format suitable for the custom data loader.
-
-### 2️⃣ Start Training
-To initiate the training loop, execute the main Python script or run the cells within the provided Jupyter Notebook (`main.ipynb`). 
-
-**If using the Jupyter Notebook:**
-1. Open `main.ipynb` in your Jupyter environment.
-2. Run the cells sequentially to initialize the model architecture, setup the data loader, and configure the optimizer (e.g., AdamW).
-3. Execute the training loop cell. The training will automatically utilize mixed-precision and gradient accumulation to fit within the GPU memory constraints.
-
-> **💡 Note:** The model weights and checkpoints will be saved periodically (e.g., to the `models/` directory) as training progresses.
